@@ -860,6 +860,10 @@ setup(void)
 		y = topbar ? 0 : wa.height - mh;
 		mw = wa.width;
 	}
+	/* X draws the border outside the window: keep it on screen */
+	mw -= 2 * border_width;
+	if (!topbar)
+		y -= 2 * border_width;
 	promptw = (prompt && *prompt) ? TEXTW(prompt) - lrpad / 4 : 0;
 	inputw = mw / 3; /* input width: ~33% of monitor width */
 	match();

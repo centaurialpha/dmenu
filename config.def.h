@@ -13,6 +13,8 @@ static const char *colors[SchemeLast][2] = {
 	/*     fg         bg       */
 	[SchemeNorm] = { "#c6c6c6", "#080808" },
 	[SchemeSel] = { "#f2f2f2", "#33468e" },
+	[SchemeSelHighlight] = { "#ebcd5e", "#33468e" },
+	[SchemeNormHighlight] = { "#ebcd5e", "#080808" },
 	[SchemeOut] = { "#080808", "#41beb2" },
 };
 /* -l option; if nonzero, dmenu uses vertical list with given number of lines */
@@ -41,5 +43,9 @@ static const XResPref resources[] = {
 	{ "dmenu.topbar",        INTEGER, &topbar },
 	{ "dmenu.lines",         INTEGER, &lines },
 	{ "dmenu.borderWidth",   INTEGER, &border_width },
+	{ "dmenu.foregroundNormHl", STRING, &colors[SchemeNormHighlight][ColFg] },
+	{ "dmenu.backgroundNormHl", STRING, &colors[SchemeNormHighlight][ColBg] },
+	{ "dmenu.foregroundSelHl",  STRING, &colors[SchemeSelHighlight][ColFg] },
+	{ "dmenu.backgroundSelHl",  STRING, &colors[SchemeSelHighlight][ColBg] },
 	{ "dmenu.fuzzy",         INTEGER, &fuzzy },
 };

@@ -23,6 +23,9 @@ static unsigned int lines      = 0;
  */
 static const char worddelimiters[] = " ";
 
+/* Size of the window border */
+static unsigned int border_width = 2;
+
 /* X resources to load at startup */
 static const XResPref resources[] = {
 	/* name                  type     address */
@@ -36,4 +39,5 @@ static const XResPref resources[] = {
 	{ "dmenu.backgroundOut", STRING,  &colors[SchemeOut][ColBg] },
 	{ "dmenu.topbar",        INTEGER, &topbar },
 	{ "dmenu.lines",         INTEGER, &lines },
+	{ "dmenu.borderWidth",   INTEGER, &border_width },
 };

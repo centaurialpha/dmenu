@@ -2,6 +2,7 @@
 /* Default settings; can be overriden by command line. */
 
 static int topbar = 1;                      /* -b  option; if 0, dmenu appears at bottom     */
+static int fuzzy  = 1;                      /* -F  option; if 0, dmenu doesn't use fuzzy matching */
 /* -fn option overrides fonts[0]; default X11 font or font set */
 static const char *fonts[] = {
 	"Iosevka Term:weight=semibold:width=125:pixelsize=18:antialias=true:autohint=true",
@@ -40,4 +41,5 @@ static const XResPref resources[] = {
 	{ "dmenu.topbar",        INTEGER, &topbar },
 	{ "dmenu.lines",         INTEGER, &lines },
 	{ "dmenu.borderWidth",   INTEGER, &border_width },
+	{ "dmenu.fuzzy",         INTEGER, &fuzzy },
 };

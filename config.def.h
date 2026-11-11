@@ -5,16 +5,16 @@ static int topbar = 1;                      /* -b  option; if 0, dmenu appears a
 static int fuzzy  = 1;                      /* -F  option; if 0, dmenu doesn't use fuzzy matching */
 /* -fn option overrides fonts[0]; default X11 font or font set */
 static const char *fonts[] = {
-	"Iosevka Term:weight=semibold:width=125:pixelsize=18:antialias=true:autohint=true",
+	"Input Mono:pixelsize=18:antialias=true:autohint=true",
 	"Symbols Nerd Font Mono:pixelsize=18:antialias=true:autohint=true",
 };
 static const char *prompt      = NULL;      /* -p  option; prompt to the left of input field */
 static const char *colors[SchemeLast][2] = {
 	/*     fg         bg       */
-	[SchemeNorm] = { "#c6c6c6", "#080808" },
-	[SchemeSel] = { "#f2f2f2", "#33468e" },
-	[SchemeSelHighlight] = { "#ebcd5e", "#33468e" },
-	[SchemeNormHighlight] = { "#ebcd5e", "#080808" },
+	[SchemeNorm] = { "#9a9a9a", "#0a0a0a" },
+	[SchemeSel] = { "#f2f2f2", "#1270a8" },
+	[SchemeSelHighlight] = { "#ffd43b", "#0e4361" },
+	[SchemeNormHighlight] = { "#ffd43b", "#0a0a0a" },
 	[SchemeOut] = { "#080808", "#41beb2" },
 };
 /* -l option; if nonzero, dmenu uses vertical list with given number of lines */
@@ -30,7 +30,7 @@ static unsigned int min_lineheight = 8;
 static const char worddelimiters[] = " ";
 
 /* Size of the window border */
-static unsigned int border_width = 2;
+static unsigned int border_width = 0;
 
 /* X resources to load at startup */
 static const XResPref resources[] = {
